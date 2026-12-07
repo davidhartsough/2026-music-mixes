@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <g stroke="#000000">
+    <rect fill="#1ed762" height="188" rx="32" ry="32" stroke-dasharray="null" stroke-width="4" width="188" x="2" y="2"
+      stroke-linecap="round" />
+    <g fill="#000000" font-size="80" text-anchor="middle"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'Noto Sans', sans-serif">
+      <text x="96" y="88">20</text>
+      <text x="96" y="156">26</text>
+    </g>
+  </g>
+</svg>
